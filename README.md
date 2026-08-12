@@ -50,6 +50,17 @@ My goal is to become a skilled Front-End Developer by continuously learning, bui
 
 🚀 Learn • Build • Improve • Grow
 
+## 🛠️ Tech Stack
+
+### Frontend
+HTML • CSS • JavaScript
+
+### Tools
+Git • GitHub • VS Code
+
+### Database
+PostgreSQL • MariaDB
+
 ## 📫 Connect With Me
 
 - GitHub: [@khushi27225](https://github.com/khushi27225)
