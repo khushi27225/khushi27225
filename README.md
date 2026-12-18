@@ -1,34 +1,59 @@
-Hi, I'm Khushi 👋
+✨ Hey, I'm Khushi!
 
 BCA Student | Aspiring Front-End Developer
 
-I'm a BCA student learning web development and exploring how websites and web applications are built.
+Learning to build, one project at a time.
 
-I enjoy learning new technologies, practicing coding concepts, and building projects to improve my skills.
+---
 
-Currently, I'm learning React and exploring backend development with Node.js, Express.js, and MongoDB.
+🌷 About Me
 
-I believe in learning step by step, practicing consistently, and improving through real-world projects.
+Hi! I'm Khushi, a BCA student exploring the world of web development.
 
-💻 Skills & Technologies
+- 💻 Interested in creating websites and web applications.
+- 🌱 Currently learning React and modern web technologies.
+- 🛠️ Improving my skills through hands-on projects.
+- 🎯 Working towards becoming a skilled Front-End Developer.
 
-- HTML
-- CSS
-- JavaScript
-- React (Learning)
-- Node.js (Learning)
-- Express.js (Learning)
-- MongoDB (Learning)
-- Git & GitHub
+---
 
-🚀 Projects
+🧰 Technologies I'm Learning
+
+Technology| Level
+HTML| Learning & Practicing
+CSS| Learning & Practicing
+JavaScript| Learning & Practicing
+React.js| Currently Learning
+Node.js| Exploring
+Express.js| Exploring
+MongoDB| Exploring
+Git & GitHub| Practicing
+
+---
+
+🚀 Featured Project
 
 Job Application Tracker
 
-A MERN stack project built as part of my full-stack development learning journey.
+A full-stack learning project built using the MERN stack.
 
-"View Project" (https://github.com/khushi27225/job-application-tracker)
+Features:
+
+- Add, view, edit and delete job applications.
+- Track application statuses.
+- View dynamic dashboard statistics.
+- Store application data using MongoDB.
+
+🔗 "Explore My Project" (https://github.com/khushi27225/job-application-tracker)
+
+---
 
 🌱 My Goal
 
-To become a skilled web developer by continuously learning, practicing, and building projects.
+To keep learning, build meaningful projects, and grow as a developer.
+
+Learn → Build → Improve → Repeat
+
+---
+
+🤍 Thanks for visiting my profile!
