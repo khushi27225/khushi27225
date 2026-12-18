@@ -1,66 +1,34 @@
-### Hi, I'm Khushi 👋
+Hi, I'm Khushi 👋
 
-## 👩‍💻 About Me
+BCA Student | Aspiring Front-End Developer
 
-I'm Khushi, a BCA student and aspiring Front-End Developer.
+I'm a BCA student learning web development and exploring how websites and web applications are built.
 
-I enjoy building responsive and interactive web applications using HTML, CSS and JavaScript. I believe in learning by building projects and continuously improving my coding and problem-solving skills.
+I enjoy learning new technologies, practicing coding concepts, and building projects to improve my skills.
 
-Currently, I'm expanding my knowledge of modern JavaScript technologies and working towards building real-world web applications.
+Currently, I'm learning React and exploring backend development with Node.js, Express.js, and MongoDB.
 
-💡 I learn by building, experimenting, and improving.
+I believe in learning step by step, practicing consistently, and improving through real-world projects.
 
-🚀Learning → Building → Improving
-
-## 🛠️ Skills
+💻 Skills & Technologies
 
 - HTML
 - CSS
 - JavaScript
+- React (Learning)
+- Node.js (Learning)
+- Express.js (Learning)
+- MongoDB (Learning)
 - Git & GitHub
-- SQL
 
-## 📚 Currently Learning
+🚀 Projects
 
-- React
-- Node.js
-- Express.js
+Job Application Tracker
 
-## 🚀 JavaScript Projects
+A MERN stack project built as part of my full-stack development learning journey.
 
-I have built several JavaScript projects, including:
+"View Project" (https://github.com/khushi27225/job-application-tracker)
 
-- Student To-Do List
-- Student Marks Calculator
-- Live Search Filter
-- Random Joke Generator
-- Quote Generator
-- Weather App
-- Quiz App
-- Dictionary App
-- Movie Search App
-- Music Search App
-- Expense Tracker App
-- Recipe Finder App
-- GitHub Finder App
+🌱 My Goal
 
-## 🎯 Goal
-
-My goal is to become a skilled Front-End Developer by continuously learning, building real-world projects, and improving my problem-solving skills.
-
-🚀 Learn • Build • Improve • Grow
-
-## 🛠️ Tech Stack
-
-### Frontend
-HTML • CSS • JavaScript
-
-### Tools
-Git • GitHub • VS Code
-
-### Database
-PostgreSQL • MariaDB
-
-## 📫 Connect With Me
-
-- GitHub: [@khushi27225](https://github.com/khushi27225)
+To become a skilled web developer by continuously learning, practicing, and building projects.
