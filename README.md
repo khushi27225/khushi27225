@@ -19,15 +19,15 @@ Hi! I'm Khushi, a BCA student exploring the world of web development.
 
 🧰 Technologies I'm Learning
 
-Technology| Level
-HTML| Learning & Practicing
-CSS| Learning & Practicing
-JavaScript| Learning & Practicing
-React.js| Currently Learning
-Node.js| Exploring
-Express.js| Exploring
-MongoDB| Exploring
-Git & GitHub| Practicing
+Technology       |         Level
+HTML             |         Learning & Practicing
+CSS              |         Learning & Practicing
+JavaScript       |         Learning & Practicing
+React.js         |         Currently Learning
+Node.js          |         Exploring
+Express.js       |         Exploring
+MongoDB          |         Exploring
+Git & GitHub     |         Practicing
 
 ---
 
