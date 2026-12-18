@@ -10,10 +10,10 @@ Learning to build, one project at a time.
 
 Hi! I'm Khushi, a BCA student exploring the world of web development.
 
-- 💻 Interested in creating websites and web applications.
-- 🌱 Currently learning React and modern web technologies.
-- 🛠️ Improving my skills through hands-on projects.
-- 🎯 Working towards becoming a skilled Front-End Developer.
+-  Interested in creating websites and web applications.
+-  Currently learning React and modern web technologies.
+-  Improving my skills through hands-on projects.
+-  Working towards becoming a skilled Front-End Developer.
 
 ---
 
